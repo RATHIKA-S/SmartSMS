@@ -1,0 +1,3 @@
+# Optional locally. Remote registration requires this Cloudflare secret.
+# REGISTRATION_SECRET=replace-with-a-long-random-invitation
+# APP_ORIGIN=https://your-dashboard.example

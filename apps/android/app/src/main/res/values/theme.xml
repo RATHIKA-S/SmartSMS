@@ -1,0 +1,6 @@
+<resources>
+    <style name="GatewayTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#176B59</item>
+        <item name="colorSecondary">#317E70</item>
+    </style>
+</resources>

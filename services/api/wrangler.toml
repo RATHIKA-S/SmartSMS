@@ -1,0 +1,15 @@
+name = "smartsms"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+workers_dev = false
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smartsms"
+# Local-only configuration. Replace with your own ID before remote operations.
+database_id = "00000000-0000-4000-8000-000000000001"
+migrations_dir = "../../database/migrations"
+
+[triggers]
+crons = ["*/5 * * * *"]
